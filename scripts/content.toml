@@ -89,7 +89,7 @@ label = "Total Stars Earned"
 value = "5"
 [[metrics.stats]]
 label = "Total Commits (last year)"
-value = "195"
+value = "192"
 [[metrics.stats]]
 label = "Total PRs"
 value = "23"
