@@ -78,7 +78,7 @@ alt = "GitHub Stats — {total} total contributions since {total_range}, longest
 
 [metrics.contributions]
 total_label = "Total Contributions"
-total = "2,646"
+total = "2,679"
 total_range = "Mar 9, 2024 – Present"
 streak_label = "Longest Streak"
 streak = "40"
@@ -89,7 +89,7 @@ label = "Total Stars Earned"
 value = "5"
 [[metrics.stats]]
 label = "Total Commits (last year)"
-value = "192"
+value = "186"
 [[metrics.stats]]
 label = "Total PRs"
 value = "23"
@@ -102,19 +102,19 @@ value = "2"
 
 [[metrics.languages]]
 name = "Python"
-pct = "33.40"
+pct = "33.45"
 [[metrics.languages]]
 name = "TypeScript"
-pct = "26.47"
+pct = "26.45"
 [[metrics.languages]]
 name = "PHP"
-pct = "20.03"
+pct = "20.01"
 [[metrics.languages]]
 name = "HTML"
-pct = "8.41"
+pct = "8.40"
 [[metrics.languages]]
 name = "Hack"
-pct = "3.10"
+pct = "3.09"
 [[metrics.languages]]
 name = "Blade"
 pct = "3.06"
@@ -131,7 +131,7 @@ alt = "November 2026 — This term: the capstone’s lifecycle dashboard and its
 [views]
 # a viewer counter rendered as plain text; {ord} becomes e.g. "143rd".
 # The workflow refreshes "count" nightly; locally the last known value is used.
-count = 235
+count = 236
 sentence = "You are the {ord} viewer. Welcome."
 alt = "You are the {ord} viewer. Welcome."
 
