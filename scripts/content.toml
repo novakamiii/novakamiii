@@ -78,7 +78,7 @@ alt = "GitHub Stats — {total} total contributions since {total_range}, longest
 
 [metrics.contributions]
 total_label = "Total Contributions"
-total = "2,679"
+total = "2,681"
 total_range = "Mar 9, 2024 – Present"
 streak_label = "Longest Streak"
 streak = "40"
@@ -89,7 +89,7 @@ label = "Total Stars Earned"
 value = "5"
 [[metrics.stats]]
 label = "Total Commits (last year)"
-value = "186"
+value = "183"
 [[metrics.stats]]
 label = "Total PRs"
 value = "23"
