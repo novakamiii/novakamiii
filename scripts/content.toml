@@ -78,7 +78,7 @@ alt = "GitHub Stats — {total} total contributions since {total_range}, longest
 
 [metrics.contributions]
 total_label = "Total Contributions"
-total = "2,735"
+total = "2,764"
 total_range = "Mar 9, 2024 – Present"
 streak_label = "Longest Streak"
 streak = "40"
@@ -102,22 +102,22 @@ value = "2"
 
 [[metrics.languages]]
 name = "Python"
-pct = "33.12"
+pct = "32.86"
 [[metrics.languages]]
 name = "TypeScript"
-pct = "26.36"
+pct = "26.91"
 [[metrics.languages]]
 name = "PHP"
-pct = "19.97"
+pct = "19.83"
 [[metrics.languages]]
 name = "HTML"
-pct = "8.23"
+pct = "8.17"
 [[metrics.languages]]
 name = "Hack"
-pct = "3.03"
+pct = "3.01"
 [[metrics.languages]]
 name = "Blade"
-pct = "3.00"
+pct = "2.97"
 
 [skills]
 heading = "Stack"
